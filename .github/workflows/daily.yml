@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     name: Trigger Daily Java/Maven Update
-    runs-on: [self-hosted, qemu]
+    runs-on: ebpro-org
     steps: 
       - name: Checkout repository and submodules
         uses: actions/checkout@v3
